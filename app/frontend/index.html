@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Document Automation Assistant</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="container">
+        <h1>Document Automation Assistant</h1>
+
+        <textarea id="prompt" placeholder="Enter your question here..."></textarea>
+
+        <button onclick="generateSummary()">Generate Summary</button>
+        <button onclick="downloadSummary()" id="downloadBtn" disabled>
+            Download Summary (.txt)
+        </button>
+
+        <pre id="output"></pre>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

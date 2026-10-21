@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Environment variables
+.env
+
+# Generated files
+generated_docs/
+
+# OS
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example
